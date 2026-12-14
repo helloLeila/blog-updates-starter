@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "demo": true,
+  "updatedAt": null,
+  "news": [
+    {"title":"模型评估工具增加批次比较","url":"https://example.org/demo/industry/evaluation","source":"虚构版本公告","summaryZh":"演示发布一项可并排查看两个评估批次的新功能。","summaryEn":"An illustrative release adds a side-by-side view of evaluation batches.","whyItMattersZh":"工程团队可以在升级前定位具体回归项。","tags":["评估工具"]},
+    {"title":"推理服务开放队列指标","url":"https://example.org/demo/industry/inference","source":"虚构服务公告","summaryZh":"演示服务把队列深度与等待时间纳入默认监控。","summaryEn":"An illustrative inference service now exposes queue depth and wait time.","whyItMattersZh":"容量规划可以使用真实的排队指标。","tags":["推理服务"]},
+    {"title":"工作流工具增加失败恢复入口","url":"https://example.org/demo/industry/workflow","source":"虚构产品更新","summaryZh":"演示任务执行失败后，可在最近的检查点继续处理。","summaryEn":"An illustrative workflow tool can resume failed runs from their last checkpoint.","whyItMattersZh":"可以减少长时间任务重新执行的成本。","tags":["工作流"]},
+    {"title":"数据平台增加公开版本记录","url":"https://example.org/demo/industry/datasets","source":"虚构服务公告","summaryZh":"演示用版本记录跟踪数据删除、补充和字段变更。","summaryEn":"An illustrative data platform exposes versioned additions, deletions, and schema changes.","whyItMattersZh":"实验可以绑定到明确的数据版本。","tags":["数据平台"]},
+    {"title":"开发工具增加可配置的提示词检查","url":"https://example.org/demo/industry/tooling","source":"虚构版本公告","summaryZh":"演示团队在合并前检查约定字段、长度和测试用例。","summaryEn":"An illustrative developer tool checks prompt conventions, length, and test cases before merge.","whyItMattersZh":"可将常见的提示词错误提前到代码审查阶段。","tags":["开发工具"]}
+  ]
+}

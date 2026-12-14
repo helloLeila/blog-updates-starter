@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "demo": true,
+  "updatedAt": null,
+  "events": [
+    {"title":"检索评估工作坊","city":"示例城市","location":"公共图书馆研讨室","organizer":"虚构开发者社区","summary":"现场构建小型测试集，比较两种检索方案。","sourceUrl":"https://example.org/demo/events/retrieval","registrationUrl":null,"startAt":"2026-12-21"},
+    {"title":"推理性能公开课","city":"线上","location":"演示直播间","organizer":"虚构技术讲堂","summary":"记录服务延时和吞吐量，练习定位并发瓶颈。","sourceUrl":"https://example.org/demo/events/inference","registrationUrl":null,"startAt":"2026-12-23T19:30:00+08:00"},
+    {"title":"开源维护者交流日","city":"示例城市","location":"社区活动中心","organizer":"虚构开源社群","summary":"讨论变更记录、贡献流程和版本发布。","sourceUrl":"https://example.org/demo/events/community","registrationUrl":null,"startAt":"2026-12-26"}
+  ]
+}

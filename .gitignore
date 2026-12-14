@@ -1,0 +1,4 @@
+__pycache__/
+.blog-updates/
+.env.local
+.DS_Store

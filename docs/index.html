@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17362e">
+    <title>技术剪报</title>
+    <link rel="stylesheet" href="./style.css">
+    <script type="module" src="./site.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap masthead-inner">
+        <div class="brand" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div>
+          <h1 id="site-title">技术剪报</h1>
+          <p id="site-description">工程研究、行业动态与近期技术活动</p>
+        </div>
+        <nav aria-label="栏目">
+          <a href="#distillation">每日蒸馏</a>
+          <a href="#industry">行业新闻</a>
+          <a href="#events">活动日历</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="news-grid">
+        <section id="distillation" aria-labelledby="distillation-title">
+          <header class="section-head">
+            <h2 id="distillation-title">每日蒸馏</h2>
+            <span class="status" aria-live="polite"></span>
+          </header>
+          <ol class="feed"></ol>
+        </section>
+        <section id="industry" aria-labelledby="industry-title">
+          <header class="section-head">
+            <h2 id="industry-title">行业新闻</h2>
+            <span class="status" aria-live="polite"></span>
+          </header>
+          <ol class="feed"></ol>
+        </section>
+      </div>
+      <section id="events" aria-labelledby="events-title">
+        <header class="section-head">
+          <h2 id="events-title">活动日历</h2>
+          <span class="status" aria-live="polite"></span>
+        </header>
+        <ul class="feed"></ul>
+      </section>
+    </main>
+  </body>
+</html>

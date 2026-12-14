@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "demo": true,
+  "updatedAt": null,
+  "news": [
+    {"title":"用小批量回放评估检索改动","url":"https://example.org/demo/distillation/retrieval","source":"虚构工程笔记","summaryZh":"演示用固定问题集比较两个检索配置，分别记录命中率、延迟与无结果比例。","summaryEn":"A fixed query set compares two retrieval configurations on hit rate, latency, and missing results.","whyItMattersZh":"把结果和运行成本一起记录，便于决定是否上线。","tags":["检索","评估"]},
+    {"title":"给模型任务设计低成本回归集","url":"https://example.org/demo/distillation/regression","source":"虚构工程笔记","summaryZh":"演示如何从线上失败样本中按类型抽样，构建每天可跑的回归集。","summaryEn":"Sample production failures by type to build an affordable daily regression suite.","whyItMattersZh":"在模型升级和提示词修改前有一组稳定基线。","tags":["模型评估"]},
+    {"title":"先量化请求排队再调推理并发","url":"https://example.org/demo/distillation/queues","source":"虚构性能简报","summaryZh":"演示把排队时间、首字时延和生成速度拆开记录。","summaryEn":"Measure queue time, time to first token, and generation speed separately.","whyItMattersZh":"可以定位延迟来自队列还是模型计算。","tags":["推理","性能"]},
+    {"title":"如何保留工作流失败上下文","url":"https://example.org/demo/distillation/recovery","source":"虚构工程笔记","summaryZh":"演示为每一步记录输入引用、运行版本和失败阶段，方便从检查点恢复。","summaryEn":"Record input references, versions, and failure stages to support checkpoint recovery.","whyItMattersZh":"排查时可以还原失败前的任务状态。","tags":["工作流"]},
+    {"title":"缓存命中率需要结合更新频率看","url":"https://example.org/demo/distillation/cache","source":"虚构性能简报","summaryZh":"演示对经常变更的数据设置独立缓存周期并测量过期比例。","summaryEn":"Use shorter cache windows for frequently updated data and measure staleness.","whyItMattersZh":"可以衡量延迟收益与数据新鲜度之间的取舍。","tags":["缓存"]}
+  ]
+}
